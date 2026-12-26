@@ -1,0 +1,5 @@
+data/alerts_export.json
+.lab/
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,30 @@
+technique,legacy_technique,test_number,test_name,test_guid,tactic,executor,destructive,index_commit
+T1059.003,,3,Suspicious Execution via Windows Command Shell,d0eb3597-a1b3-4d65-b33b-2cda8d397f20,execution,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1027,T1059.001,2,Execute base64-encoded PowerShell,a50d5a97-2531-499e-a1de-5544c74432c6,stealth,powershell,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1053.005,,2,Scheduled task Local,42f53695-ad4a-4546-abb6-7d837f644a71,persistence,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1053.005,,7,Scheduled Task Executing Base64 Encoded Commands From Registry,e895677d-4f06-49ab-91b6-ae3742d0a2ba,persistence,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1547.001,,1,Reg Key Run,e55be3fd-3521-4610-9d1a-e210e42dcf05,persistence,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1547.001,,4,Suspicious vbs file run from startup Folder,2cb98256-625e-4da9-9d44-f2e5f90b8bd5,persistence,powershell,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1543.003,,2,Service Installation CMD,981e2942-e433-44e9-afc1-8c957a1496b6,persistence,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1546.003,,1,Persistence via WMI Event Subscription - CommandLineEventConsumer,3c64f177-28e2-49eb-a799-d767b24dd1e0,persistence,powershell,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1003.001,,2,Dump LSASS.exe Memory using comsvcs.dll,2536dee2-12fb-459a-8c37-971844fa73be,credential-access,powershell,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1003.002,,1,"Registry dump of SAM, creds, and secrets",5c2571d0-1572-416d-9676-812e64ca9f44,credential-access,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1136.001,,4,Create a new user in a command prompt,6657864e-0323-4206-9344-ac9cd7265a4f,persistence,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1218.011,,4,Rundll32 advpack.dll Execution,d91cae26-7fc1-457b-a854-34c8aad48c89,stealth,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1218.005,,2,Mshta executes VBScript to execute malicious command,906865c3-e05f-4acc-85c4-fbc185455095,stealth,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1218.010,,1,Regsvr32 local COM scriptlet execution,449aa403-6aba-47ce-8a37-247d21ef0306,stealth,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1105,,7,certutil download (urlcache),dd3b61dd-7bbc-48cd-ab51-49ad1a776df0,command-and-control,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1197,,1,Bitsadmin Download (cmd),3c73d728-75fb-4180-a12f-6712864d7421,persistence,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1047,,5,WMI Execute Local Process,b3bdfc91-b33e-4c6d-a5c8-d64bee0276b3,execution,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1047,,7,Create a Process using WMI Query and an Encoded Command,7db7a7f9-9531-4840-9b30-46220135441c,execution,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1569.002,,1,Execute a Command as a Service,2382dee2-a75f-49aa-9378-f52df6ed3fb1,execution,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1021.002,,1,Map admin share,3386975b-367a-4fbb-9d77-4dcf3639ffd3,lateral-movement,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1490,,1,Windows - Delete Volume Shadow Copies,43819286-91a9-4369-90ed-d31fb4da2c01,impact,command_prompt,yes,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1112,,7,Change Powershell Execution Policy to Bypass,f3a6cceb-06c9-48e5-8df8-8867a6814245,defense-impairment,powershell,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1082,,1,System Information Discovery,66703791-c902-4560-8770-42b8a91f7667,discovery,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1087.001,,8,Enumerate all accounts on Windows (Local),80887bec-5a9b-4efc-a81d-f83eb2eb32ab,discovery,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1016,,1,System Network Configuration Discovery on Windows,970ab6a1-0157-4f3f-9a73-ec4166754b23,discovery,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1057,,2,Process Discovery - tasklist,c5806a4f-62b8-4900-980b-c7ec004e9908,discovery,command_prompt,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1055.001,,1,Process Injection via mavinject.exe,74496461-11a1-4982-b439-4d87a550d254,privilege-escalation,powershell,no,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1685.005,T1070.001,1,Clear Logs,e6abb60e-26b8-41da-8aae-0c35174b0967,defense-impairment,command_prompt,yes,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
+T1685,T1562.001,20,Tamper with Windows Defender Command Prompt,aa875ed4-8935-47e2-b2c5-6ec00ab220d2,defense-impairment,command_prompt,yes,a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6
