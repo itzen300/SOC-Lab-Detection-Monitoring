@@ -25,7 +25,7 @@ Write these in a notepad. Commands below use the example values; **replace them 
 | Name | Example (yours will differ) | Where you find it |
 | --- | --- | --- |
 | Ubuntu username | `soclab` | You choose it in step 4 |
-| Wazuh VM host-only IP | `192.168.92.130` | `ip -br a` in step 5 |
+| Wazuh VM host-only IP | `192.168.92.129` | `ip -br a` in step 5 |
 | Windows VM name | `WIN-VICTIM` | Windows setup, step 6 |
 
 ## 1. Check your laptop first
@@ -97,12 +97,12 @@ On the VM console run:
 ip -br a
 ```
 
-You will see two lines with addresses (names like `ens33` and `ens37`). The one whose address is in your VMnet1 subnet (example `192.168.92.130`) is the **host-only IP**. Write it down. **[S05]**
+You will see two lines with addresses (names like `ens33` and `ens37`). The one whose address is in your VMnet1 subnet (example `192.168.92.129`) is the **host-only IP**. Write it down. **[S05]**
 
 Now on your **Windows laptop**, open Command Prompt:
 
 ```bat
-ssh soclab@192.168.92.130
+ssh soclab@192.168.92.129
 ```
 
 Type `yes` for the fingerprint question, then your password. From here on, run commands in this SSH window (copy and paste works).
@@ -151,7 +151,7 @@ All three services (`wazuh.manager`, `wazuh.indexer`, `wazuh.dashboard`) should 
 
 ### 5.4 Open the dashboard
 
-On your Windows laptop, open a browser to `https://192.168.92.130` (your IP). The browser warns about the certificate; choose Advanced > proceed (it is your own lab). Log in with user `admin` and the default password from the upstream Wazuh Docker file (`SecretPassword`). Those are public defaults, acceptable here only because the network is isolated. **[S08]** (do not capture the password)
+On your Windows laptop, open a browser to `https://192.168.92.129` (your IP). The browser warns about the certificate; choose Advanced > proceed (it is your own lab). Log in with user `admin` and the default password from the upstream Wazuh Docker file (`SecretPassword`). Those are public defaults, acceptable here only because the network is isolated. **[S08]** (do not capture the password)
 
 **Check:** you see the Wazuh dashboard. If the page does not load, wait two minutes and retry; then see Troubleshooting.
 
@@ -171,7 +171,7 @@ Take a VMware **snapshot** of `wazuh` named `wazuh-working` (VM > Snapshot > Tak
 
 ```powershell
 ipconfig
-ping 192.168.92.130
+ping 192.168.92.129
 ```
 
 **Check:** you see two adapters (one NAT, one in your VMnet1 range) and the ping to the Wazuh VM replies. **[S10]**
@@ -191,7 +191,7 @@ cd soc-lab-detection-coverage-main
 3. Run the setup, using the Wazuh VM's host-only IP:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\windows\setup_victim.ps1 -ManagerIp 192.168.92.130
+powershell -ExecutionPolicy Bypass -File .\scripts\windows\setup_victim.ps1 -ManagerIp 192.168.92.129
 ```
 
 It installs logging settings, Sysmon, the Wazuh agent and Atomic Red Team, and adds a Defender exclusion for the atomics folder. That last item weakens this VM on purpose; this VM is disposable. **[S11]**
@@ -262,7 +262,7 @@ When it ends it writes `data\runs.csv`. **[S17]**
 Copy it to the Wazuh VM (from the victim's PowerShell):
 
 ```powershell
-scp .\data\runs.csv soclab@192.168.92.130:~/soc-lab-detection-coverage/data/runs.csv
+scp .\data\runs.csv soclab@192.168.92.129:~/soc-lab-detection-coverage/data/runs.csv
 ```
 
 Then on the Wazuh VM:
@@ -316,9 +316,9 @@ On the Wazuh VM, commit the results from there, or copy files to your laptop fir
 
 ```bat
 cd C:\Users\KIIT0001\Documents\GitHub\soc-lab-detection-coverage\soc-lab-detection-coverage
-scp -r soclab@192.168.92.130:~/soc-lab-detection-coverage/results .
-scp soclab@192.168.92.130:~/soc-lab-detection-coverage/data/runs.csv data/
-scp soclab@192.168.92.130:~/soc-lab-detection-coverage/rules/local_rules.xml rules/
+scp -r soclab@192.168.92.129:~/soc-lab-detection-coverage/results .
+scp soclab@192.168.92.129:~/soc-lab-detection-coverage/data/runs.csv data/
+scp soclab@192.168.92.129:~/soc-lab-detection-coverage/rules/local_rules.xml rules/
 ```
 
 Save your screenshots into `docs\evidence\` (naming in `docs/evidence/README.md`), fill `docs/learning-log.md`, then:
