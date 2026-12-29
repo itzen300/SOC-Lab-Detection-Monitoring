@@ -9,6 +9,8 @@
   Tests flagged destructive=yes are skipped unless -IncludeDestructive is given.
   Take a VM snapshot first and revert after destructive tests.
 
+  Note for -Path : Fix run_automics defaults paths on Windows Powershell 5.1
+
 .PARAMETER PauseSeconds
   Quiet gap between tests. Keep it larger than the evaluator's --grace window
   (default 120 s) so one test's alerts are never credited to the next.
