@@ -1,8 +1,0 @@
-{
-  "label": "before",
-  "window_hours": 2.0,
-  "alerts": 0,
-  "alerts_per_hour": 0.0,
-  "min_level": 3,
-  "top_rules": []
-}
