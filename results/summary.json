@@ -1,28 +1,31 @@
 {
-  "label": "before",
+  "label": "before-l7",
   "settings": {
     "grace_sec": 120,
-    "min_level": 3,
+    "min_level": 7,
     "skipped_runs": 0
   },
   "tests": 25,
-  "detected_mapped": 9,
-  "detected_mapped_rate": 0.36,
+  "detected_mapped": 5,
+  "detected_mapped_rate": 0.2,
   "detected_mapped_ci95": [
-    0.20247656431735636,
-    0.5548184539895337
+    0.08860454100652487,
+    0.3913133553653824
   ],
-  "detected_any": 25,
-  "detected_any_rate": 1.0,
+  "detected_any": 16,
+  "detected_any_rate": 0.64,
   "detected_any_ci95": [
-    0.8668035060468213,
-    1.0
+    0.44518154601046633,
+    0.7975234356826436
   ],
-  "mttd_median_sec": 2.2,
-  "mttd_mean_sec": 4.800000000000001,
+  "mttd_median_sec": 4.2,
+  "mttd_mean_sec": 6.94,
   "missed_mapped": [
+    "T1059.003 Suspicious Execution via Windows Command Shell",
     "T1053.005 Scheduled task Local",
     "T1053.005 Scheduled Task Executing Base64 Encoded Commands From Registry",
+    "T1547.001 Reg Key Run",
+    "T1543.003 Service Installation CMD",
     "T1003.001 Dump LSASS.exe Memory using comsvcs.dll",
     "T1218.011 Rundll32 advpack.dll Execution",
     "T1218.005 Mshta executes VBScript to execute malicious command",
@@ -34,6 +37,7 @@
     "T1021.002 Map admin share",
     "T1112 Change Powershell Execution Policy to Bypass",
     "T1082 System Information Discovery",
+    "T1087.001 Enumerate all accounts on Windows (Local)",
     "T1016 System Network Configuration Discovery on Windows",
     "T1057 Process Discovery - tasklist",
     "T1055.001 Process Injection via mavinject.exe"

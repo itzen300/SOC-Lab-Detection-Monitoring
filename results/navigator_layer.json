@@ -1,5 +1,5 @@
 {
-  "name": "SOC lab coverage (before)",
+  "name": "SOC lab coverage (before-l7)",
   "versions": {
     "attack": "19",
     "navigator": "5.1.0",
@@ -10,8 +10,8 @@
   "techniques": [
     {
       "techniqueID": "T1059.003",
-      "score": 1,
-      "color": "#66bb6a",
+      "score": 0,
+      "color": "#ef5350",
       "comment": "Suspicious Execution via Windows Command Shell"
     },
     {
@@ -34,8 +34,8 @@
     },
     {
       "techniqueID": "T1547.001",
-      "score": 1,
-      "color": "#66bb6a",
+      "score": 0,
+      "color": "#ef5350",
       "comment": "Reg Key Run"
     },
     {
@@ -46,8 +46,8 @@
     },
     {
       "techniqueID": "T1543.003",
-      "score": 1,
-      "color": "#66bb6a",
+      "score": 0,
+      "color": "#ef5350",
       "comment": "Service Installation CMD"
     },
     {
@@ -136,8 +136,8 @@
     },
     {
       "techniqueID": "T1087.001",
-      "score": 1,
-      "color": "#66bb6a",
+      "score": 0,
+      "color": "#ef5350",
       "comment": "Enumerate all accounts on Windows (Local)"
     },
     {
